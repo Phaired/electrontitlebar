@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'"
+    />
+    <title>POC custom-electron-titlebar</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>⚡ POC <span>custom-electron-titlebar</span></h1>
+      <p class="lead">
+        La barre du haut n'est pas native : elle est dessinée par la lib, avec le menu
+        applicatif intégré et les boutons de fenêtre.
+      </p>
+
+      <section class="card">
+        <h2>Essaie</h2>
+        <ul>
+          <li>Ouvre le menu <b>Thème</b> dans la barre → la couleur de la barre change.</li>
+          <li>Menu <b>Fichier ▸ Nouveau / Ouvrir</b> → message ci-dessous (IPC).</li>
+          <li>Double-clic sur la barre → maximise / restaure la fenêtre.</li>
+        </ul>
+        <button id="ping">Tester l'IPC (ping → main)</button>
+        <p class="log" id="log">En attente d'une action…</p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

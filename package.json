@@ -1,0 +1,21 @@
+{
+  "name": "poc-custom-titlebar",
+  "version": "1.0.0",
+  "description": "POC Electron + Vite avec custom-electron-titlebar",
+  "main": "./out/main/index.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview"
+  },
+  "dependencies": {
+    "custom-electron-titlebar": "^4.2.8"
+  },
+  "devDependencies": {
+    "electron": "^43.1.1",
+    "electron-vite": "^5.0.0",
+    "vite": "^7.3.6"
+  }
+}
